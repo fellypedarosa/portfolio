@@ -1,0 +1,226 @@
+[
+  {
+    "id": "foto-supervisor-corp",
+    "type": "photo",
+    "src": "/images/fotos/foto_corporativa_de_administracao_de_ambiente_corporativo.webp",
+    "title": "Monitoramento de Ativos de TI",
+    "description": "Registro do cotidiano profissional em ambiente corporativo, focado na análise das demandas diárias e no monitoramento contínuo dos ativos de tecnologia da informação.",
+    "category": "Gerenciamento"
+  },
+  {
+    "id": "foto-opnsense-corp",
+    "type": "photo",
+    "src": "/images/fotos/administracao_de_firewall_opnsense_em_ambiente_corporativo.webp",
+    "title": "Resolução de Falha e Manutenção de Firewall",
+    "description": "Solução de uma queda de conectividade na rede administrativa. Após a análise dos logs do firewall OPNsense, foi identificada e mitigada uma tempestade de pacotes ARP. O trabalho incluiu a instalação do driver oficial para garantir a estabilidade do sistema e a aplicação de regras de isolamento de rede.",
+    "category": "Segurança & Redes"
+  },
+  {
+    "id": "foto-remoto",
+    "type": "photo",
+    "src": "/images/fotos/atendimento_remoto_a_clientes.webp",
+    "title": "Atendimento de Suporte Remoto",
+    "description": "Registro de uma rotina de suporte técnico de TI, realizando o atendimento remoto a usuários para a resolução de demandas operacionais diárias.",
+    "category": "Sistemas & Suporte"
+  },
+  {
+    "id": "foto-aulas-linux",
+    "type": "photo",
+    "src": "/images/fotos/aulas_praticas_em_ambiente_linux.webp",
+    "title": "Laboratório Prático de Linux",
+    "description": "Estudo e aprimoramento de conhecimentos através do treinamento Linux Essentials da LINUXtips. O laboratório prático foi montado para aplicar conceitos que vão desde o gerenciamento de processos até a manipulação de arquivos em cenários reais.",
+    "category": "Sistemas Operacionais"
+  },
+  {
+    "id": "foto-notebook-backup",
+    "type": "photo",
+    "src": "/images/fotos/backup_e_formatacao_de_notebook.webp",
+    "title": "Formatação e Backup de Notebook",
+    "description": "Serviço autônomo de formatação de um notebook. O atendimento incluiu a realização de backup completo dos arquivos para um disco externo, a instalação limpa do Windows 11 e a posterior restauração dos dados do usuário.",
+    "category": "Hardware & Suporte"
+  },
+  {
+    "id": "foto-hardware-notebook",
+    "type": "photo",
+    "src": "/images/fotos/concerto_de_notebooks_e_computadores.webp",
+    "title": "Manutenção e Reparo de Hardware",
+    "description": "Serviço autônomo de manutenção em um notebook que não estava ligando. O processo envolveu a desmontagem do equipamento, higienização interna, testes de componentes e a substituição da bateria.",
+    "category": "Hardware & Reparos"
+  },
+  {
+    "id": "foto-ghost-parallel",
+    "type": "photo",
+    "src": "/images/fotos/farmatacao_de_computadores_em_paralelo_usando_ghost_ferramenta_de_imagens.webp",
+    "title": "Instalação de Sistema Operacional via Rede",
+    "description": "Rotina de deploy executada no Hospital Conceição, envolvendo a formatação e instalação do Windows em quatro computadores simultaneamente. A técnica utilizou imagens armazenadas em servidor e inicialização via rede para otimizar o processo.",
+    "category": "Automação & Setup"
+  },
+  {
+    "id": "foto-opnsense-imersao",
+    "type": "photo",
+    "src": "/images/fotos/imersao_em_firewall_e_politicas_avancadas_de_opnsense.webp",
+    "title": "Laboratório Intensivo de Firewall OPNsense",
+    "description": "Imersão prática para estudo e configuração do firewall OPNsense. O ambiente de laboratório real foi criado para testar e ajustar configurações, abrangendo desde os conceitos básicos até técnicas mais avançadas.",
+    "category": "Segurança & Redes"
+  },
+  {
+    "id": "foto-infra-logica",
+    "type": "photo",
+    "src": "/images/fotos/projeto_de_organizacao_de_infraestrutura_logica_cameras_switch_roteador_de_borda_e_conectorizacao_de_cabos.webp",
+    "title": "Reestruturação de Infraestrutura de Rede",
+    "description": "Projeto de reestruturação de rede executado em uma filial fora do horário comercial. O trabalho contemplou a instalação de um rack dedicado, reorganização do cabeamento, novo switch, configuração de roteador com failover automático e a ligação de Access Points e equipamentos de CFTV.",
+    "category": "Infraestrutura de Rede"
+  },
+  {
+    "id": "foto-vigia-opencv",
+    "type": "photo",
+    "src": "/images/fotos/teste_de_bibliotecas_para_visao_computacional.webp",
+    "title": "Teste de Conceito em Visão Computacional",
+    "description": "Desenvolvimento de um projeto pessoal em Python integrando a biblioteca OpenCV. O teste demonstrou a implementação de um sistema para detecção de movimento utilizando as webcams dos notebooks.",
+    "category": "Virtualização & Servidores"
+  },
+  {
+    "id": "foto-links-nobreak",
+    "type": "photo",
+    "src": "/images/fotos/teste_de_links_de_internet_predio_estava_sem_energia_eletrica_e_antes_de_voltar_a_energia_ligue_o_firewall_e_os_links_em_um_nobreak_para_testar_os_links.webp",
+    "title": "Verificação de Links em Queda de Energia",
+    "description": "Ação preventiva no prédio administrativo durante uma falta de energia prolongada. Envolveu o uso de um nobreak para manter o firewall e os modems das operadoras ativos, possibilitando testar a conectividade da rede e garantir que não houvesse rompimentos físicos antes do restabelecimento da luz.",
+    "category": "Energia & Redundância"
+  },
+  {
+    "id": "foto-perfil-pessoal",
+    "type": "photo",
+    "src": "/images/fotos/uma_foto_minha_de_perfil_pessoal.webp",
+    "title": "Fellype Rosa",
+    "description": "Para tirar um pouco o foco das telas e dos servidores, esse sou eu fora do ambiente corporativo. Estudante na reta final de Ciência da Computação e atuando com infraestrutura de TI, sou um cara prático que gosta de colocar a mão na massa e resolver os problemas de frente. Um registro mais leve e direto, só para mostrar quem é a pessoa por trás das entregas, dos cabos e das linhas de comando.",
+    "category": "Profissional"
+  },
+  {
+    "id": "cert-linux",
+    "type": "cert",
+    "src": "/images/cert/linux_essentials.webp",
+    "title": "Linux Essentials (LinuxTips)",
+    "description": "Certificação atestando o domínio profundo de administração de sistemas Linux, FHS, comandos bash, controle de processos, pacotes de sistemas e shell scripting.",
+    "category": "Sistemas Operacionais"
+  },
+  {
+    "id": "cert-opnsense",
+    "type": "cert",
+    "src": "/images/cert/firewall_opensense.webp",
+    "title": "Firewall OPNsense Certified",
+    "description": "Especialização avançada em firewalls open source OPNsense, contemplando IPS/IDS preventivos, rotas redundantes failover, IPSec VPN, e controle de tráfego QoS.",
+    "category": "Segurança & Redes"
+  },
+  {
+    "id": "cert-nist",
+    "type": "cert",
+    "src": "/images/cert/seguranÇa_cibernetica_guia_nist_para_infraestrutura_critica.webp",
+    "title": "Segurança Cibernética - Padrões NIST",
+    "description": "Capacitação teórica baseada no guia NIST (EUA) voltado a infraestruturas industriais e de missão crítica, governança de riscos corporativos e segurança digital.",
+    "category": "Segurança Cibernética"
+  },
+  {
+    "id": "cert-clickup",
+    "type": "cert",
+    "src": "/images/cert/clickup_selo_de_usuario_avanÇado.webp",
+    "title": "ClickUp Verified Power User",
+    "description": "Selo oficial atestando domínio avançado da ferramenta de orquestração ClickUp para automação de tarefas de TI e cronogramas Agile.",
+    "category": "Produtividade & Gestão"
+  },
+  {
+    "id": "cert-big-data",
+    "type": "cert",
+    "src": "/images/cert/analise_de_dados_e_big_data.webp",
+    "title": "Análise de Dados & Big Data",
+    "description": "Formação focada em estruturação estatística de volumes massivos de informações, modelagem de dados relacionais e dashboards Looker Studio.",
+    "category": "Dados & Big Data"
+  },
+  {
+    "id": "cert-computacao-grafica",
+    "type": "cert",
+    "src": "/images/cert/computaÇÃo_grafica_e_realidade_virtual.webp",
+    "title": "Computação Gráfica & Realidade Virtual",
+    "description": "Estudo acadêmico de modelagem tridimensional, renderizadores de iluminação realista e engines gráficas 3D em tempo real.",
+    "category": "Computação Gráfica"
+  },
+  {
+    "id": "cert-modelagem",
+    "type": "cert",
+    "src": "/images/cert/modelagem_de_software.webp",
+    "title": "Arquitetura e Modelagem de Software",
+    "description": "Modelagem de diagramas UML de alta precisão, padrões de projeto estruturais (Design Patterns) e ciclo de vida de soluções computacionais complexas.",
+    "category": "Engenharia de Software"
+  },
+  {
+    "id": "cert-mysql",
+    "type": "cert",
+    "src": "/images/cert/mysql.webp",
+    "title": "Administração de Banco de Dados MySQL",
+    "description": "Modelagem de bancos relacionais, normalização de dados, queries complexas DML/DDL, indexação de tabelas e performance tuning.",
+    "category": "Monitoramento & Dados"
+  },
+  {
+    "id": "cert-python1",
+    "type": "cert",
+    "src": "/images/cert/python_3_nivel_1.webp",
+    "title": "Programação Python 3 - Nível Fundamental",
+    "description": "Construção de algoritmos estruturados, automação de leitura de arquivos Excel/JSON, estruturas de dados integradas e modularização com Python.",
+    "category": "Desenvolvimento"
+  },
+  {
+    "id": "cert-python2",
+    "type": "cert",
+    "src": "/images/cert/python_3_nivel_2.webp",
+    "title": "Programação Python 3 - Nível Avançado",
+    "description": "Programação orientada a objetos (POO) avançada em Python, conexões nativas com bancos de dados relacioais e automação sistemática em lote.",
+    "category": "Desenvolvimento"
+  },
+  {
+    "id": "cert- PSC",
+    "type": "cert",
+    "src": "/images/cert/programacao_de_solucoes_computacionais.webp",
+    "title": "Programação de Soluções Computacionais",
+    "description": "Desenvolvimento e otimização algorítmica robusta de rotinas sistêmicas complexas sob premissas de performance e controle de memória.",
+    "category": "Desenvolvimento"
+  },
+  {
+    "id": "cert-sistemas-distribuidos",
+    "type": "cert",
+    "src": "/images/cert/sistemas_distribuidos_e_mobile.webp",
+    "title": "Sistemas Distribuídos & Conectividade Mobile",
+    "description": "Conectividade distribuída entre servidores remotos, microsserviços via APIs REST, orquestração e concorrência sistemática.",
+    "category": "Sistemas Operacionais"
+  },
+  {
+    "id": "cert-usabilidade",
+    "type": "cert",
+    "src": "/images/cert/usabilidade_e_desenvolvimento_web_mobile_e_jogos.webp",
+    "title": "Usabilidade UX & Desenho de Sistemas Responsivos",
+    "description": "Desenho de interfaces centradas no usuário (UX/UI), testes empíricos de usabilidade, e desenvolvimento para plataformas Web e Mobile.",
+    "category": "Desenvolvimento Web"
+  },
+  {
+    "id": "cert-hacker-phishing",
+    "type": "cert",
+    "src": "/images/cert/hacker_ranger_ataques_de_phishing_com_ia.webp",
+    "title": "Hacker Ranger: Phishing com IA",
+    "description": "Segurança cibernética corporativa preventiva: mecanismos de proteção contra ataques sofisticados de engenharia social criados por inteligências artificiais.",
+    "category": "Segurança Cibernética"
+  },
+  {
+    "id": "cert-hacker-central",
+    "type": "cert",
+    "src": "/images/cert/hacker_ranger_golpe_de_falsa_central_de_atendimento.webp",
+    "title": "Hacker Ranger: Engenharia Social Nível 2",
+    "description": "Simulações de conscientização de ameaças contra técnicas de pretexto de identidade e ataques através de centrais telefônicas falsas.",
+    "category": "Segurança Cibernética"
+  },
+  {
+    "id": "cert-hacker-remoto",
+    "type": "cert",
+    "src": "/images/cert/hacker_ranger_trabalho_remoto_com_pc_pessoal.webp",
+    "title": "Hacker Ranger: BYOD e Segurança Remota",
+    "description": "Hardening de VPNs corporativas e diretrizes de higiene digital para o uso seguro de estações domésticas e notebooks em conexões de trabalho remoto.",
+    "category": "Segurança Cibernética"
+  }
+]

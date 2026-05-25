@@ -1,0 +1,30 @@
+<svg viewBox="0 0 100 100" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+  <!-- Fundo do Quadrado Preto com Bordas Arredondadas e Borda Dinâmica -->
+  <rect x="5" y="5" width="90" height="90" rx="22" fill="#09090b" stroke="var(--color-border, rgba(230, 0, 0, 0.12))" stroke-width="2" style="transition: stroke 0.3s ease;" />
+  
+  <!-- Símbolo F em Vetor Dinâmico (Laser-cut Cyber-design) -->
+  <g fill="var(--color-accent, #e60000)" style="transition: fill 0.3s ease;">
+    <!-- Espinha Vertical do F (Representação de Servidor Rack) -->
+    <path d="M 25 25 H 35 V 75 H 25 Z" />
+    
+    <!-- Slots horizontais escuros simulando gavetas de servidores (Rack Blades) -->
+    <rect x="23" y="34" width="14" height="2.5" rx="0.5" fill="#09090b" />
+    <rect x="23" y="47" width="14" height="2.5" rx="0.5" fill="#09090b" />
+    <rect x="23" y="60" width="14" height="2.5" rx="0.5" fill="#09090b" />
+    
+    <!-- LEDs Verdes minúsculos do rack ativos para autenticidade técnica -->
+    <circle cx="27" cy="35.25" r="0.75" fill="#10b981" />
+    <circle cx="27" cy="48.25" r="0.75" fill="#10b981" />
+    <circle cx="27" cy="61.25" r="0.75" fill="#10b981" />
+    
+    <!-- Braço Superior do F (Speed Line F1 chanfrado e agressivo) -->
+    <path d="M 35 25 H 72 L 64 35 H 35 Z" />
+    
+    <!-- Braço do Meio do F (Segunda Speed Line canalizando conectividade) -->
+    <path d="M 35 44 H 56 L 50 52 H 35 Z" />
+    
+    <!-- Nó de rede flutuante (LED indicador de sincronismo do banco de dados) -->
+    <circle cx="62" cy="48" r="2.5" />
+    <circle cx="70" cy="30" r="1.5" opacity="0.7" />
+  </g>
+</svg>

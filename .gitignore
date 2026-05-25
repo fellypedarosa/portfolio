@@ -1,0 +1,60 @@
+# Dependências do Node (Vite / React)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Compilação e Build
+dist/
+dist-ssr/
+*.local
+
+# Logs e Diagnósticos
+*.log
+logs/
+*.sys.log
+
+# Diretórios e Arquivos de IDEs e Editores
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Sistemas Operacionais
+.DS_Store
+.DS_Store?
+ehthumbs.db
+Thumbs.db
+
+# Diretórios Pessoais e Arquivos Brutos e Pesados (Fotos/Certificados Originais)
+/Fotos/
+/cert/
+
+# Segurança e Credenciais Sensíveis (NUNCA COMMITAR CHAVES SSL)
+/certbot/conf/
+/certbot/www/.well-known/acme-challenge/
+.env
+.env.*
+!.env.example
+secrets/
+*.pem
+*.key
+*.pub
+
+# Arquivos Temporários e Cache de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
+optimize_readme_assets.py
+
+# Outros servidores Nginx locais temporarios
+/nginx/nginx_temp.conf
+

@@ -1,0 +1,51 @@
+version: '3.8'
+
+services:
+  portfolio-app:
+    build: .
+    container_name: felipe-portfolio
+    restart: unless-stopped
+    ports:
+      - "8094:80"          # Expõe a aplicação na porta 8094
+    networks:
+      - site
+
+  nginx:
+    image: nginx:latest
+    container_name: fellype-nginx
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./nginx/nginx.conf:/etc/nginx/nginx.conf
+      - ./nginx/mime.types:/etc/nginx/mime.types
+      - ./nginx/nginx_temp.conf:/etc/nginx/nginx_temp.conf
+    restart: always
+    networks:
+      chatwoot_default:
+      evolution_evolution_net:
+      site:
+      gitlab:
+      vigia:
+      portainer:
+      n8n:
+      nextcloud:
+        ipv4_address: 172.22.0.4
+
+networks:
+  site:
+    external: true
+  gitlab:
+    external: true
+  vigia:
+    external: true
+  portainer:
+    external: true
+  nextcloud:
+    external: true
+  n8n:
+    external: true
+  chatwoot_default:
+    external: true
+  evolution_evolution_net:
+    external: true
