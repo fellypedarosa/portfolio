@@ -73,6 +73,10 @@ Como este é o portfólio de um especialista em Segurança Cibernética, aplicam
 
 * **Zero Vulnerabilidades**: Auditoria limpa com `npm audit` (0 falhas).
 * **Mitigação de Injeção**: Código estruturado de forma defensiva, sem o uso de `dangerouslySetInnerHTML`, `eval()` ou parsing inseguro de strings.
+* **Hardening de IP e Roteamento**: O arquivo de configuração principal do Nginx inclui um bloco `default_server` que dropa silenciosamente (`return 444`) qualquer requisição vinda de domínios deprecados (como `flly.dev.br`) ou diretamente pelo IP cru do servidor, impedindo o carregamento do portfólio fora dos canais oficiais.
+* **Decoupling de Configurações Sensíveis**: Separamos a infraestrutura local em dois arquivos:
+  - `nginx/nginx.conf`: Configurações globais e do portfólio (Público).
+  - `nginx/nginx_temp.conf`: Roteamento proxy reverso dos outros serviços locais do VPS (Git-Ignored, mantendo suas rotas privadas e ocultas do repositório público).
 * **Cabeçalhos HTTP Robustos**: Configuração direta do Nginx no contêiner injetando headers de segurança obrigatórios:
   - `X-Frame-Options: SAMEORIGIN` (previne clickjacking).
   - `X-Content-Type-Options: nosniff` (mitiga sniffing de arquivos).
@@ -104,17 +108,58 @@ EXPOSE 80
 CMD ["nginx", "-g", "daemon off;"]
 ```
 
+### Orquestrador de Stack Unificado (docker-compose.yml)
+A infraestrutura centraliza o contêiner do portfólio e o gateway reverso Nginx principal em um único ambiente orquestrado:
+
+```yaml
+version: '3.8'
+
+services:
+  portfolio-app:
+    build: .
+    container_name: felipe-portfolio
+    restart: unless-stopped
+    ports:
+      - "8094:80"
+    networks:
+      - site
+
+  nginx:
+    image: nginx:latest
+    container_name: fellype-nginx
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./nginx/nginx.conf:/etc/nginx/nginx.conf
+      - ./nginx/mime.types:/etc/nginx/mime.types
+      - ./nginx/nginx_temp.conf:/etc/nginx/nginx_temp.conf  # Ignorado no Git
+    restart: always
+    networks:
+      chatwoot_default:
+      evolution_evolution_net:
+      site:
+      gitlab:
+      vigia:
+      portainer:
+      n8n:
+      nextcloud:
+        ipv4_address: 172.22.0.4
+
+networks:
+  site:
+    external: true
+  gitlab:
+    external: true
+  # ... Demais redes externas declaradas ...
+```
+
 ### Inicialização e Build Local
 Para subir o ambiente localmente ou em produção, utilize o comando do Docker Compose na pasta raiz:
 
 ```bash
-docker compose up -d --build
+docker compose up -d --build --remove-orphans
 ```
-A aplicação ficará disponível na porta mapeada `8094`.
-
-### Roteamento e Proxy Reverso (Nginx Host)
-O contêiner está conectado à rede Docker externa `site`. O proxy reverso escuta simultaneamente ambos os domínios corporativos ativos do profissional, encaminhando as requisições de forma direta:
-* **Domínios Ativos**: `fellyperosa.com.br` e `fellypedarosa.com.br` (incluindo subdomínios `www`).
 
 ---
 
@@ -128,6 +173,10 @@ O contêiner está conectado à rede Docker externa `site`. O proxy reverso escu
 │   │   ├── cert/           # Certificados técnicos em formato WebP
 │   │   └── fotos/          # Fotos técnicas compactadas em WebP
 │   └── logo.svg            # Vetorial cinético de assinatura Fellype Rosa
+├── nginx/
+│   ├── mime.types          # Tipos MIME suportados pelo servidor
+│   ├── nginx.conf          # Configurações do Nginx e rotas do portfólio
+│   └── nginx_temp.conf     # Configurações dos outros serviços (Ignorado pelo Git)
 ├── src/
 │   ├── assets/             # Assets compilados do projeto
 │   │   └── readme/         # Imagens otimizadas (WebP) para documentação
@@ -140,8 +189,9 @@ O contêiner está conectado à rede Docker externa `site`. O proxy reverso escu
 │   │   └── gallery.json    # Banco de dados centralizado da galeria
 │   ├── App.tsx             # Arquivo principal (Layout e Chaveamento de Tema)
 │   └── index.css           # Tokens de design e animações em Vanilla CSS
+├── .gitignore              # Blindagem de segredos e credenciais locais
 ├── Dockerfile              # Setup multi-stage seguro
-├── docker-compose.yml      # Orquestrador local (Porta 8094)
+├── docker-compose.yml      # Orquestrador local da infraestrutura
 └── README.md               # Esta documentação do projeto
 ```
 
